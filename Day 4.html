@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 4 DOM Practice</title>
+</head>
+<body>
+    <h1 id="mainHeading">Hello, I am learning DOM</h1>
+    <button onclick="printHeading()">Click Me</button>
+
+    <h2 id="subHeading">I am practicing DOM manipulation</h2>
+    <button  id="btn">Click Here</button>
+
+    <script>
+        function printHeading() {
+            let heading = document.getElementById("mainHeading");
+            console.log(heading);
+        }
+
+        let heading2 = document.querySelector("#subHeading");
+        let button = document.querySelector("#btn");
+        button.addEventListener("click", function() {
+            heading2.textContent = "DOM manipulation is fun!";
+            heading2.style.color = "red"; 
+            console.log(heading2);
+
+            
+            
+        });
+
+        
+    </script>
+</body>
+</html>
